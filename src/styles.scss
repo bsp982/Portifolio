@@ -1,0 +1,32 @@
+/* Global styles – portfolio fluido */
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  font-family: 'Outfit', system-ui, sans-serif;
+  background: #0a0e14;
+  color: #e6edf3;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+a {
+  color: inherit;
+}
+
+// Remover estilo padrão do Material se ainda carregado
+.mat-mdc-button,
+.mat-mdc-card {
+  font-family: 'Outfit', system-ui, sans-serif;
+}
